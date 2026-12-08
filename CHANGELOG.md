@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the iis_urlrewrite cookbook.
 
+## [3.0.6](https://github.com/sous-chefs/iis_urlrewrite/compare/v3.0.5...v3.0.6) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([ce6c594](https://github.com/sous-chefs/iis_urlrewrite/commit/ce6c594c3ecf121eab100dd1a6b0d48476a1da87))
+
 ## [3.0.5](https://github.com/sous-chefs/iis_urlrewrite/compare/v3.0.4...v3.0.5) (2026-11-10)
 
 
